@@ -1,0 +1,4 @@
+reader_type,users,ratings,avg_rating,pct_positive,pct_neutral,pct_negative
+Light,20989,64959,3.897,68.2,23.5,8.3
+Medium,18464,207033,3.866,66.7,24.9,8.5
+Heavy,13964,706853,3.85,65.9,25.6,8.4
