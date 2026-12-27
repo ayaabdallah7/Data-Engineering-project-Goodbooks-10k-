@@ -1,0 +1,7 @@
+check,result,status
+fact_ratings rows lost in join,0,PASS
+fact_to_read rows lost in join,0,PASS
+fact_ratings user not in dim_user,0,PASS
+dim_book rows lost,0,PASS
+duplicate book_id in dim_book,0,PASS
+"duplicate (user, book) in fact_ratings",0,PASS
