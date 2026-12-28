@@ -1,7 +1,0 @@
-Q1: Highest-rated genre is Comics (4.226); lowest is Humor (3.804). Largest genre is Fantasy with 1302 books.
-Q2: Most popular author is J.K. Rowling with 17,040,448 ratings over 20 books.
-Q3: Since 1900, 2000s has the most books (3121); the best-rated decade is the 1940s (4.083).
-Q4: Most wanted book is 'The Book Thief' (2,772 users), rated 4.36.
-Q5: Light readers give 68.2% positive ratings vs 65.9% for heavy readers (avg 3.897 vs 3.85).
-Extra: Most controversial popular book is 'Fifty Shades of Grey (Fifty Shades, #1)' (rating SD 1.39).
-Performance: Parquet is 9.5x smaller than CSV and reads 2.9x faster.

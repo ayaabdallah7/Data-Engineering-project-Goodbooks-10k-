@@ -1,3 +1,0 @@
-format,size_MB,write_s,read_all_s,read_one_column_s
-CSV,28.355,2.146,0.38,0.216
-Parquet,2.972,0.302,0.132,0.008
